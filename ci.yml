@@ -53,7 +53,9 @@ steps:
   - task: NodeTool@0
     displayName: Installing Node
     inputs:
-      versionSpec: '24.x'
+      # Node.js 24.23 bundles npm 11.21, whose npx breaks Yarn .bin shims on Windows.
+      # Unpin once npm fixes https://github.com/npm/cli/issues/10344.
+      versionSpec: '24.22.x'
 
   - task: CmdLine@2
     displayName: Upgrade react-native-windows Version
