@@ -9166,14 +9166,14 @@ __metadata:
   linkType: hard
 
 "js-yaml@npm:^3.13.1":
-  version: 3.15.2
-  resolution: "js-yaml@npm:3.15.2"
+  version: 3.15.3
+  resolution: "js-yaml@npm:3.15.3"
   dependencies:
     argparse: "npm:^1.0.7"
     esprima: "npm:^4.0.0"
   bin:
     js-yaml: bin/js-yaml.js
-  checksum: 10c0/e341df211dece9d4b784849647ad7568b5b6a58a9ee58ead750482316d83276387343649fe4b71522705dc6c76acf97718588f23dc19443833ef3e75033af967
+  checksum: 10c0/c630eb835c99a5c3ebca37f7a8b45202eff09b41152e767dcb42999ff1f237762a582239e5a60ca5544b1e83561eab0ea9d072caad73107be6c61c6936b62a00
   languageName: node
   linkType: hard
 
@@ -10880,11 +10880,11 @@ __metadata:
   linkType: hard
 
 "qs@npm:~6.14.0":
-  version: 6.14.3
-  resolution: "qs@npm:6.14.3"
+  version: 6.14.4
+  resolution: "qs@npm:6.14.4"
   dependencies:
     side-channel: "npm:^1.1.1"
-  checksum: 10c0/5d302b97d9f53f82e634c59b9f7c94dcb52a0a6e8a7ddae90d5365bf295a5aca4ea6d66ce3d664cf125bf5eef81567777825dc2eae01a6b10e67c0c88d2e4e70
+  checksum: 10c0/8722748247265d7fc1d8dbd1332d54cb7d3314752558b72bd8ee0d5858e429a8c5faf8609ef7f89d39755e443a82e4c70ad159ac6a707657f8ec00abd60b1f05
   languageName: node
   linkType: hard
 
@@ -12979,11 +12979,11 @@ __metadata:
   linkType: hard
 
 "ws@npm:^6.2.3":
-  version: 6.2.7
-  resolution: "ws@npm:6.2.7"
+  version: 6.2.8
+  resolution: "ws@npm:6.2.8"
   dependencies:
     async-limiter: "npm:~1.0.0"
-  checksum: 10c0/2700856fc485ff5f199ae1345922be495ff672e7af2f584897e23868a0fbdc12b1f055f2630e37d54527f4c9fef26a0792eaa1498ed55e36f0f67d5fee54eaba
+  checksum: 10c0/129da735261ef796c20c4bd412344e4c986c72ccde9f11d862cd9d6425a5c92eb77ef910d967e9124296f6b3e379701b5bf6521bfd9422c620fdfbc55251157b
   languageName: node
   linkType: hard
 
